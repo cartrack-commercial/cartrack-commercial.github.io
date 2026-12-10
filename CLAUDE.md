@@ -1063,6 +1063,30 @@ insurance **quote comparisons** for the RMs.
   Western quotes and the client's own comparison report (the password is in Brendan's mail, not stored
   here). The files were read but nothing was built or sent. If it is ever reopened: the "original policy"
   attached there is a Hollard QUOTE, and the real current schedule is not among the attachments.
+  - 🆕 **THE WHOLE-GROUP MARKET EXERCISE (10 Dec 2026, same day).** The CEO of Cartrack Insurance (a
+    chartered accountant: "figures and ratios") asked Brendan for market quotes on everything the group
+    insures, by 11 Dec. Inputs: the group fleet register (2 Nov 2026), King Price claims workbooks (report
+    to 30 Nov, register to 7 Dec), four photos of King Price bordereaux, and the **six King Price schedules
+    of 10 Dec**: two fleets (Cartrack, Found), the head office building, Cartrack Manufacturing, Garoca
+    Management Services, Karooooo Logistics t/a Picup. **D&O is closed and out of scope.**
+  - **Built (scratchpad only, never in the repo):** a 10-page programme review for the CEO ("where were we
+    overcharged", every item graded Proven / Estimate / Question), an 8-page **insurer RFQ with prices in**
+    (three lots), **five per-policy summaries** (group management only, the baseline each market quote is
+    measured against; the building's baseline is the morning's pack), and two Excel annexures for insurers
+    (fleet schedule with flags; claims run with excess, no personal information). Seven PDFs + two annexures.
+  - **Method lessons (keep):** (1) the two **fleet policies carry non-motor sections** (electronic equipment
+    at data centres, liability, office contents), so the fleet **register** premium is NOT what is debited;
+    an RFQ that lists only the motor leaves those sections uninsured on a move. (2) King Price claims data
+    starts on 1 Mar 2018 while premium starts in Feb 2018; say so beside any nine-year loss ratio.
+    (3) "Net claim cost" in King Price's report = paid plus outstanding less salvage and recoveries incl.
+    expected, before VAT; write-off settlements in the register carry VAT. (4) Split settlements: a
+    write-off paid in two parts must be counted in full or the settled-to-insured ratio is understated.
+    (5) Match vehicles on **VIN**, not registration: the register has TBA plates, defective VINs and one
+    plate on two vehicles. (6) A deposit premium ("slider") clause must be read against the premium
+    actually paid, not the deposit printed years earlier. (7) Insurer-facing material carries NO internal
+    finding against the incumbent, no driver names, ID or phone numbers, no claim descriptions (POPIA).
+  - Sources and packs stay OFF this public repo. Re-pull from Anne's Gmail/Outlook (Brendan's mails of
+    10 Dec 2026) if needed.
 
 ## RM System: 2 Sept 2026 recovery + open requests (read before touching data)
 
