@@ -86,6 +86,15 @@ reissues and client information (section 6). As of 17 Oct 2026 the chat runs und
   placement, matches the market price ([S00]).
 - 10 Dec 2026, decision: a homeowners' association comparison received on 3 Dec was left unworked on the
   head of the host agency's instruction ([S00]).
+- 10 Dec 2026, afternoon: the host agency's chief executive, a chartered accountant, asked for market
+  quotes on everything the host group insures, by the next day. Delivered the same afternoon: a 10pp
+  programme review for the chief executive (nine underwriting years reconciled to the incumbent's own
+  reports, every overpayment item graded proven, estimate or question), an 8pp request for quotation to
+  the market with current prices in (three lots), five per-policy summaries as the baseline for the
+  market quotes, and two Excel annexures (fleet schedule with flags; claims run with the excess on each
+  claim and no personal information). The proven overpayment was small (vehicles listed twice, written
+  off vehicles still charged); the material exposure is a deposit premium clause on the fleet. All of
+  it is kept off the public repository ([S00]).
 
 **Sales and results**
 - A cheese manufacturer group's fleet and property deal was reported signed at **R210,000/month**
@@ -195,8 +204,8 @@ Innovations, confirm what the arrangement with the host agency allows.
 
 - **Reconcile to the cent** on the all-in monthly figure (VAT, fees, Sasria). Print the as-quoted
   total beside any corrected one.
-- **Match fleets by registration, not by count or value.** Two items share a value by coincidence;
-  two registrations never do.
+- **Match fleets by VIN, then registration, never by count or value.** Two items share a value by
+  coincidence; registrations can be missing or typed onto two vehicles, VINs rarely.
 - **Find the decisive cover by client type:** pollution for tankers, fare-paying passenger liability
   for buses, work-away liability for installers and funeral operators, hoists for workshops,
   liability for schools.
@@ -212,6 +221,9 @@ Innovations, confirm what the arrangement with the host agency allows.
   connector. HEIC conversion, scanned PDFs read as images.
 - **Judgement under pressure:** "less is more" closing proposals (3 pages) when the RM needs to
   close, and full teardown playbooks when the RM needs to argue.
+- **Programme review for a finance-trained executive:** every figure graded proven, estimate or
+  question; every ratio with its basis stated (VAT, Sasria, ten months or annualised); one page that
+  answers the question asked before any detail.
 - **Governance:** keeping security weaknesses and personal names out of public repositories, and
   removing work that exposed them.
 
@@ -239,6 +251,11 @@ Innovations, confirm what the arrangement with the host agency allows.
   limit, disclosure of the building's occupancies, the incumbent's answer to two lower quotes, the
   commission split with the placing intermediary, whether Sasria's R500m limit is topped up, and
   written confirmation of cover from the D&O underwriter ([S00]).
+- Host group market exercise (10 Dec 2026): market questions by 16 Dec, indicative terms 18 Dec, final
+  terms 15 Jan 2027, inception 1 Feb 2027. From the incumbent: its working under the deposit premium
+  clause, removal and refund of vehicles listed twice and of written off vehicles, an invoice for one
+  unexplained receipt, the building credit. From the group: a subsidiary's stock value, vehicle use and
+  telematics fitment ([S00]).
 - Four delivered packs call a quotation wrong for dividing Sasria by 10 (see lesson 4): tell the RMs
   the printed monthly totals stand, and correct the packs if they are reused.
 - New-business policy review: real premium (debit order) and a market quotation (RM).
@@ -286,6 +303,8 @@ the accounts executive's name.
 - **Seed prospects with real names and premiums**: `SEED_DEALS` in the RM System's `index.html`.
 - **The host agency's accounts executive's name**: never, in any form.
 - **The actuary's call-centre file** (real agent names and performance): session upload only.
+- **The host group's own fleet register, claims workbooks, bordereaux photos and policy schedules**:
+  session scratchpad and e-mail only.
 
 ---
 
@@ -309,6 +328,9 @@ the accounts executive's name.
 9. Write the business description correctly. Two accounts were insured under a description of a
    business they do not run.
 10. Moving is not free: bonuses, funds and claims-made retro dates are part of the price.
+11. A fleet policy can carry non-motor sections. The fleet register's premium is then not what is
+    debited, and a request that lists only the motor leaves those sections uninsured on a move.
+12. A total loss paid in two parts must be counted in full, or the settled-to-insured ratio reads low.
 
 ---
 
@@ -321,3 +343,4 @@ the accounts executive's name.
 - 2 Nov 2026: transporter fleet closed and placed; recorded under sales and results (sections 2, 4 and 6).
 - 10 Dec 2026: host group's own building and D&O review delivered; one comparison left unworked on instruction (sections 2 and 6).
 - 10 Dec 2026: host group building review rebuilt as a three-way; Sasria "divided by 10" finding withdrawn (sections 2, 4, 6 and 8).
+- 10 Dec 2026: host group market exercise delivered: programme review, request for quotation, five policy summaries, two annexures (sections 2, 5, 6, 7 and 8).
