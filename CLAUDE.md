@@ -1014,6 +1014,22 @@ insurance **quote comparisons** for the RMs.
   - ✅ **CLOSED (2 Nov 2026): fleet placed with VAPS HCV at R670,000/mo, −R71,039/mo** (Brendan's figure;
     VAPS schedule not seen here). Used as the case study in Brendan's management presentation.
 
+- **Cartrack group's OWN insurance, for Brendan (10 Dec 2026).** Two mails from Brendan that morning:
+  (1) the head office building, **Purple Rain Properties No 444 (Pty) Ltd, 13 Keyes Avenue**: King Price
+  `COM26499` (placed by Cartrack Insurance Agency) v **Santam quotation 1983249 via ASI Blue** (binder
+  210/9018, RM Bernard). Santam is ≈20% cheaper if Sasria holds, and it adds loss of rent and escalation.
+  Gates: Santam's own Sasria, the PL retro date, the PL limit (R27.5m → R20m), and disclosing the armoury
+  and storage. The CIB quote is still awaited. The real group saving depends on the commission split
+  with ASI.
+  (2) **the group D&O renewal with Camargue, via Tranquille.** Same cover at +2.5%. **It lapsed on
+  30 Nov 2026 until Camargue confirms cover in writing.**
+  A 7-page pack and an Afrikaans WhatsApp went to Anne. 🔒 **The pack and its sources are kept OFF this
+  public repo:** they hold the group D&O terms and exclusions and the HQ building's values. Re-pull
+  them from Anne's Outlook if needed (subjects "Quotation: Purple Rain CRM:0135006" and "Renewal for
+  Cartrack (Pty) Ltd D&O").
+  Also seen, but not worked: Brendan's 3 Dec mails "3rd on 3rd", with the original schedule, a Western
+  quote and a final quote from Mel (the password is in Brendan's mail, not stored here).
+
 ## RM System: 2 Sept 2026 recovery + open requests (read before touching data)
 
 - **Second small loss, 2 Sept 2026.** Elizabeth's "Missing work" tab showed **geo fire (R4,100/m) and
