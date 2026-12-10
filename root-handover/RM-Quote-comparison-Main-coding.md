@@ -71,6 +71,14 @@ reissues and client information (section 6). As of 17 Oct 2026 the chat runs und
 - 27 Oct 2026: a programme summary (not a comparison) for a long-haul transporter whose fleet insurer had
   just cancelled for non-payment: fleet, buildings and goods in transit, each with its excess structure,
   9pp, for the client meeting of 28 Oct ([S14]).
+- 10 Dec 2026: for the head of the host agency, a review of the host group's own insurance in one 7pp
+  pack with its Afrikaans WhatsApp. The head office building: incumbent against one new market, about
+  20% cheaper (R12,147/mo) if Sasria holds, with loss of rent and escalation added, but a lower
+  liability limit, a blank retro date and undisclosed occupancies to settle first. The group directors'
+  and officers' renewal: same cover at +2.5%, and not on cover until the underwriter confirms in
+  writing. The pack and its sources are kept off the public repository ([S00]).
+- 10 Dec 2026, decision: a homeowners' association comparison received on 3 Dec was left unworked on the
+  head of the host agency's instruction ([S00]).
 
 **Sales and results**
 - A cheese manufacturer group's fleet and property deal was reported signed at **R210,000/month**
@@ -218,6 +226,9 @@ Innovations, confirm what the arrangement with the host agency allows.
   writing and re-quote the full list; incumbent's accrued profit share; dealership quote to restore demo
   use, passenger cover and retro dates; client's stock register split into dealer stock and rental cars.
   Dealership quote lapses 20 Nov 2026 ([S13]).
+- Host group's own cover (10 Dec 2026): the new market's own Sasria figure and liability retro date, a
+  second market's quote still awaited, the commission split with the placing intermediary, and written
+  confirmation of cover from the D&O underwriter ([S00]).
 - New-business policy review: real premium (debit order) and a market quotation (RM).
 - Abattoir: the full 72-page current schedule, and where the tanker is insured today.
 - Medical waste fleet: current schedule arrived 21 Sept 2026 and the deal was ungated. Still open: the
@@ -293,3 +304,4 @@ the accounts executive's name.
 - 22 Oct 2026: two-comparison pack delivered for a rental fleet and dealership (sections 2, 4 and 6).
 - 27 Oct 2026: programme summary delivered for a transporter whose fleet was cancelled (sections 2, 4 and 6).
 - 2 Nov 2026: transporter fleet closed and placed; recorded under sales and results (sections 2, 4 and 6).
+- 10 Dec 2026: host group's own building and D&O review delivered; one comparison left unworked on instruction (sections 2 and 6).
