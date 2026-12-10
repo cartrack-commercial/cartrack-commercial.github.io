@@ -110,6 +110,24 @@ insurance **quote comparisons** for the RMs.
    an error and the pack loses. Caught 3 Sept 2026: the Cordiguard pack led with ONE at
    ≈R40,208 (the honest like-for-like on 25 vehicles) while ONE's quote says R42,932.86 for 27,
    and Elizabeth flagged the mismatch. Name the gap and what causes it, every time.
+2c. ❌ **SASRIA MONTHLY = ANNUAL ÷ 10. THAT IS SASRIA'S OWN TARIFF, NOT AN INSURER'S ERROR**
+   (found 10 Dec 2026). Sasria's published rates schedule (effective 1 Oct 2025, on sasria.co.za)
+   prints every monthly rate at one tenth of the annual rate: Fire Commercial 0.039228% a year and
+   0.003923% a month, Fire Commercial (Office) 0.028188% and 0.002819%, cars R26.23 and R2.62. A
+   monthly policy therefore pays 120% of the annual Sasria over a year. Confirmed on a live schedule:
+   King Price's monthly Sasria on the group head office is the office rate to the cent.
+   **This overturns a finding made on four earlier deals, where a quote was called wrong for
+   "dividing Sasria by 10, not 12" and the RM was told to get it reissued. The insurers were right.**
+   The printed monthly totals stand: **Lomaen** Bryte R42,868.39 full cover and R15,051.34 vehicles
+   only (not R42,305.81 and R15,002.46) · **Vuyos** Bryte R136,128.65 (its Sasria is right; the
+   glass error in the ANNUAL column still stands) · **Impact / Bandini** Hollard Trucking
+   R216,015.33 (not R212,556.36) · **Lesedi** Western R23,673.36 and Bryte R28,871.93 (not
+   R23,177.90 and R28,791.98). The recommendations on all four are unchanged; the differences are
+   R49 to R3,459 a month. Never raise this as an error again, and when an insurer quotes Sasria on
+   an annual basis, do NOT divide by 12 to compare with a monthly quote.
+   Also from the same schedule and Sasria's 2026 wording notes: **Sasria pays at most R500m a year
+   per policyholder across all material damage**, with a further R500m only if the excess of loss
+   layer is expressly bought. Flag it on any risk with sums insured above R500m.
 3. **Line-for-line**, current vs each proposal, with a per-line verdict + plain-English "why".
 4. **Recommendation logic:** *dearer-but-better = still move; only a genuine cover GAP justifies holding.* Credit a proposal for extra cover the current lacks (don't treat added cover as just "more expensive").
 5. **The decisive cover varies by client type** — find it and lead with it:
@@ -1014,19 +1032,32 @@ insurance **quote comparisons** for the RMs.
   - ✅ **CLOSED (2 Nov 2026): fleet placed with VAPS HCV at R670,000/mo, −R71,039/mo** (Brendan's figure;
     VAPS schedule not seen here). Used as the case study in Brendan's management presentation.
 
-- **Cartrack group's OWN insurance, for Brendan (10 Dec 2026).** Two mails from Brendan that morning:
+- **Cartrack group's OWN insurance, for Brendan (10 Dec 2026).** Three mails from Brendan that day:
   (1) the head office building, **Purple Rain Properties No 444 (Pty) Ltd, 13 Keyes Avenue**: King Price
   `COM26499` (placed by Cartrack Insurance Agency) v **Santam quotation 1983249 via ASI Blue** (binder
-  210/9018, RM Bernard). Santam is ≈20% cheaper if Sasria holds, and it adds loss of rent and escalation.
-  Gates: Santam's own Sasria, the PL retro date, the PL limit (R27.5m → R20m), and disclosing the armoury
-  and storage. The CIB quote is still awaited. The real group saving depends on the commission split
-  with ASI.
+  210/9018, RM Bernard) v **CIB / Guardrisk, also via ASI Blue** (his later mail "FW: Purple Rain
+  Properties No 444", "2de quote vir die gebou"; the PDF password is in that mail, not stored here).
+  **Three-way result: before Sasria the two quotes are within R344 a month of each other and about 27%
+  below King Price**, so the price is real. Santam ≈20% cheaper all in if Sasria stays as today, CIB
+  ≈16.5% as quoted with its own Sasria (the first Sasria figure that includes the new rent cover, and
+  about 10% under Sasria's published office rate, so it may rise). Both add loss of rent; only Santam
+  adds escalation.
+  **Santam leads** (escalation in the price, flat building excess, 100% own capacity). **CIB is the
+  fallback**: liability R25m against Santam's R20m and legal defence R250k, but its quote prints a
+  policy-wide **firearms and armed response exclusion** (the building has an armoury), the excess is
+  printed two ways (form v covering mail: 10% up to R100,000), terms rest on reinsurers with a survey
+  within 30 days AFTER inception, no escalation, and neither quote states the PL retro date.
+  **Best outcome for the group: King Price matches**, because the saving and the commission both stay
+  in the group; at CIB the group is worse off than staying if ASI keeps the commission.
+  Still open: Santam's own Sasria, the retro date, the liability limit, disclosure of the armoury and
+  storage, the commission split with ASI, King Price's answer. Also flagged: Sasria's R500m limit
+  against sums insured above it.
   (2) **the group D&O renewal with Camargue, via Tranquille.** Same cover at +2.5%. **It lapsed on
   30 Nov 2026 until Camargue confirms cover in writing.**
-  A 7-page pack and an Afrikaans WhatsApp went to Anne. 🔒 **The pack and its sources are kept OFF this
-  public repo:** they hold the group D&O terms and exclusions and the HQ building's values. Re-pull
-  them from Anne's Outlook if needed (subjects "Quotation: Purple Rain CRM:0135006" and "Renewal for
-  Cartrack (Pty) Ltd D&O").
+  An 8-page pack (second edition, three-way) and an Afrikaans WhatsApp went to Anne. 🔒 **The pack and
+  its sources are kept OFF this public repo:** they hold the group D&O terms and exclusions and the HQ
+  building's values. Re-pull them from Anne's Outlook if needed (subjects "Quotation: Purple Rain
+  CRM:0135006", "FW: Purple Rain Properties No 444" and "Renewal for Cartrack (Pty) Ltd D&O").
   ⛔ **Do NOT work the "3rd on 3rd" mails (Brendan, 10 Dec 2026: only the Cartrack comparison, not the
   other one).** Those are his 3 Dec mails for 3 on Third Houghton HOA (RM Phillip): a Hollard quote via RBS,
   Western quotes and the client's own comparison report (the password is in Brendan's mail, not stored
