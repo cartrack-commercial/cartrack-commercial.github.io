@@ -331,6 +331,9 @@ the accounts executive's name.
 11. A fleet policy can carry non-motor sections. The fleet register's premium is then not what is
     debited, and a request that lists only the motor leaves those sections uninsured on a move.
 12. A total loss paid in two parts must be counted in full, or the settled-to-insured ratio reads low.
+13. A request for quotation must state the expiring premium basis, not just the debit. Under a deposit
+    premium clause the debit is a deposit: print the thresholds, layers and amounts charged. List survey
+    warranties, noted interests and any differing renewal date, and mark open claims outside the ratio.
 
 ---
 
@@ -344,3 +347,4 @@ the accounts executive's name.
 - 10 Dec 2026: host group's own building and D&O review delivered; one comparison left unworked on instruction (sections 2 and 6).
 - 10 Dec 2026: host group building review rebuilt as a three-way; Sasria "divided by 10" finding withdrawn (sections 2, 4, 6 and 8).
 - 10 Dec 2026: host group market exercise delivered: programme review, request for quotation, five policy summaries, two annexures (sections 2, 5, 6, 7 and 8).
+- 10 Dec 2026: independent check of the market pack; request rebuilt to nine pages with the expiring premium basis and warranties disclosed (section 8).
