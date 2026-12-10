@@ -220,7 +220,7 @@ Innovations, confirm what the arrangement with the host agency allows.
 ## 6. What is open (17 Oct 2026)
 
 **Waiting on insurers (RMs to send the reissue e-mails in their playbooks)**
-- Civil contractor: plant quote list and name, Sasria ÷12 on two quotes, liability extensions
+- Civil contractor: plant quote list and name (the Sasria query is withdrawn, lesson 4), liability extensions
   restored. Two quotes lapse 5 and 11 Nov 2026.
 - Abattoir: pollution cover on the diesel tanker, and written confirmation that R5m third party
   covers fire. Quote lapses about 30 Oct 2026.
