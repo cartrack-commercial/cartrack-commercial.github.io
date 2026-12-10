@@ -1027,8 +1027,11 @@ insurance **quote comparisons** for the RMs.
   public repo:** they hold the group D&O terms and exclusions and the HQ building's values. Re-pull
   them from Anne's Outlook if needed (subjects "Quotation: Purple Rain CRM:0135006" and "Renewal for
   Cartrack (Pty) Ltd D&O").
-  Also seen, but not worked: Brendan's 3 Dec mails "3rd on 3rd", with the original schedule, a Western
-  quote and a final quote from Mel (the password is in Brendan's mail, not stored here).
+  ⛔ **Do NOT work the "3rd on 3rd" mails (Brendan, 10 Dec 2026: only the Cartrack comparison, not the
+  other one).** Those are his 3 Dec mails for 3 on Third Houghton HOA (RM Phillip): a Hollard quote via RBS,
+  Western quotes and the client's own comparison report (the password is in Brendan's mail, not stored
+  here). The files were read but nothing was built or sent. If it is ever reopened: the "original policy"
+  attached there is a Hollard QUOTE, and the real current schedule is not among the attachments.
 
 ## RM System: 2 Sept 2026 recovery + open requests (read before touching data)
 
