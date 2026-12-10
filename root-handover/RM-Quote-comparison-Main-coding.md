@@ -77,6 +77,13 @@ reissues and client information (section 6). As of 17 Oct 2026 the chat runs und
   liability limit, a blank retro date and undisclosed occupancies to settle first. The group directors'
   and officers' renewal: same cover at +2.5%, and not on cover until the underwriter confirms in
   writing. The pack and its sources are kept off the public repository ([S00]).
+- 10 Dec 2026, same day: a second market's quote arrived and the pack was rebuilt as a three-way, 8pp.
+  Before Sasria the two new markets are within R344/mo of each other and about 27% below the
+  incumbent, which proves the price. The first market stays the lead (escalation in its price, flat
+  excess, full own capacity); the second is the fallback (higher liability limit, but a firearms and
+  armed response exclusion on a building with an armoury, an excess printed two ways, and terms that
+  rest on reinsurers with a survey after inception). Best outcome for the group: the incumbent, its own
+  placement, matches the market price ([S00]).
 - 10 Dec 2026, decision: a homeowners' association comparison received on 3 Dec was left unworked on the
   head of the host agency's instruction ([S00]).
 
@@ -156,6 +163,8 @@ Innovations, confirm what the arrangement with the host agency allows.
 **Errors caught in insurers' quotations**
 - Sasria divided by 10 instead of 12, on quotations from three insurers' spreadsheets, across four
   accounts ([S05], [S04], [S10], [S03]).
+  ❌ Withdrawn 10 Dec 2026: Sasria's own tariff sets the monthly rate at one tenth of the annual
+  rate, so those quotations were right. Do not use this as a proof point (see lesson 4).
 - A dropped zero on a R15m building ([S04]) and on R21.7m of rent cover at a
   special-needs school ([S11]).
 - A quote covering 20 of 27 vehicles and under-insuring one by R885,000 ([S09]).
@@ -226,9 +235,12 @@ Innovations, confirm what the arrangement with the host agency allows.
   writing and re-quote the full list; incumbent's accrued profit share; dealership quote to restore demo
   use, passenger cover and retro dates; client's stock register split into dealer stock and rental cars.
   Dealership quote lapses 20 Nov 2026 ([S13]).
-- Host group's own cover (10 Dec 2026): the new market's own Sasria figure and liability retro date, a
-  second market's quote still awaited, the commission split with the placing intermediary, and written
-  confirmation of cover from the D&O underwriter ([S00]).
+- Host group's own cover (10 Dec 2026): the lead market's own Sasria figure, liability retro date and
+  limit, disclosure of the building's occupancies, the incumbent's answer to two lower quotes, the
+  commission split with the placing intermediary, whether Sasria's R500m limit is topped up, and
+  written confirmation of cover from the D&O underwriter ([S00]).
+- Four delivered packs call a quotation wrong for dividing Sasria by 10 (see lesson 4): tell the RMs
+  the printed monthly totals stand, and correct the packs if they are reused.
 - New-business policy review: real premium (debit order) and a market quotation (RM).
 - Abattoir: the full 72-page current schedule, and where the tanker is insured today.
 - Medical waste fleet: current schedule arrived 21 Sept 2026 and the deal was ungated. Still open: the
@@ -283,7 +295,10 @@ the accounts executive's name.
    proof (12 Aug 2026 data loss).
 2. An empty `catch` hides a broken safety net. The snapshots never wrote for six weeks.
 3. Count policies before comparing. A second policy reversed one recommendation and enlarged another.
-4. Insurers' spreadsheets repeat the same error: check Sasria ÷12 on every quote.
+4. Check the tariff before calling an insurer wrong. On four deals a quotation was flagged for dividing
+   Sasria by 10 instead of 12. Sasria's own published schedule sets every monthly rate at one tenth of
+   the annual rate, so the insurers were right and the finding was withdrawn on 10 Dec 2026. It was
+   found by pricing a live schedule against the published rate, which matched to the cent.
 5. A number on our pack that is on neither the quote nor the schedule reads as our mistake. Show the
    as-quoted figure beside every correction.
 6. Public repositories are public. Names, passcodes and simulated plans with real owners do not
@@ -305,3 +320,4 @@ the accounts executive's name.
 - 27 Oct 2026: programme summary delivered for a transporter whose fleet was cancelled (sections 2, 4 and 6).
 - 2 Nov 2026: transporter fleet closed and placed; recorded under sales and results (sections 2, 4 and 6).
 - 10 Dec 2026: host group's own building and D&O review delivered; one comparison left unworked on instruction (sections 2 and 6).
+- 10 Dec 2026: host group building review rebuilt as a three-way; Sasria "divided by 10" finding withdrawn (sections 2, 4, 6 and 8).
