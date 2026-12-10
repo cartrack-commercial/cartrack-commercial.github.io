@@ -1085,6 +1085,11 @@ insurance **quote comparisons** for the RMs.
     plate on two vehicles. (6) A deposit premium ("slider") clause must be read against the premium
     actually paid, not the deposit printed years earlier. (7) Insurer-facing material carries NO internal
     finding against the incumbent, no driver names, ID or phone numbers, no claim descriptions (POPIA).
+    (8) An RFQ must state the expiring premium BASIS, not only the debit: where a deposit premium clause
+    applies, the monthly debit is a deposit, so print the thresholds, the layers and what was charged.
+    Also list survey warranties, noted interests, and any policy whose renewal date differs from the
+    proposed inception. Open claims not yet authorised must be marked as outside the loss ratio.
+    (Caught by an independent check of the RFQ on 10 Dec 2026, before it went out.)
   - Sources and packs stay OFF this public repo. Re-pull from Anne's Gmail/Outlook (Brendan's mails of
     10 Dec 2026) if needed.
 
