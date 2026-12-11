@@ -1054,7 +1054,14 @@ insurance **quote comparisons** for the RMs.
   against sums insured above it.
   (2) **the group D&O renewal with Camargue, via Tranquille.** Same cover at +2.5%. **It lapsed on
   30 Nov 2026 until Camargue confirms cover in writing.**
-  An 8-page pack (second edition, three-way) and an Afrikaans WhatsApp went to Anne. 🔒 **The pack and
+  An 8-page pack (second edition, three-way) and an Afrikaans WhatsApp went to Anne.
+  🆕 **11 Dec 2026, third edition, BUILDING ONLY** (Brendan: the D&O is a separate policy and concluded).
+  King Price reissued the schedule on 10 Dec, every section x0.72 from 1 Dec, cover unchanged. The CEO
+  asked for the full comparison "so he can see where King Price overcharged": the pack now shows the gap
+  section by section (it was the building rate and the liability rate; contents and theft were never
+  above the market), the rates as ratios, and the premium history since May 2024 from King Price's own
+  report. Advice: stay with King Price only if it adds loss of rent and escalation, reprices liability and
+  credits the December debit. 9 pages, scratchpad only, same rule as below. 🔒 **The pack and
   its sources are kept OFF this public repo:** they hold the group D&O terms and exclusions and the HQ
   building's values. Re-pull them from Anne's Outlook if needed (subjects "Quotation: Purple Rain
   CRM:0135006", "FW: Purple Rain Properties No 444" and "Renewal for Cartrack (Pty) Ltd D&O").
